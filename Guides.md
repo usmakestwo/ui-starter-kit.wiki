@@ -1,1 +1,0 @@
-The following are guides that follow the best practices on deployment, integration, security, etc.
